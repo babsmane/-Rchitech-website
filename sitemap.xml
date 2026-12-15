@@ -1,12 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://architech.sn/</loc></url>
-  <url><loc>https://architech.sn/conseil.html</loc></url>
-  <url><loc>https://architech.sn/web-mobile.html</loc></url>
-  <url><loc>https://architech.sn/integration.html</loc></url>
-  <url><loc>https://architech.sn/cloud-devops.html</loc></url>
-  <url><loc>https://architech.sn/cybersecurite.html</loc></url>
-  <url><loc>https://architech.sn/gestion-projets.html</loc></url>
-  <url><loc>https://architech.sn/blockchain-formation.html</loc></url>
-  <url><loc>https://architech.sn/contact.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://architech.sn/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/conseil.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/conseil.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/conseil.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/en/consulting.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/conseil.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/conseil.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/web-mobile.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/web-mobile.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/web-mobile.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/web-mobile.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/en/web-mobile.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/web-mobile.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/web-mobile.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/web-mobile.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/integration.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/integration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/integration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/integration.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/en/integration.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/integration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/integration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/integration.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/cloud-devops.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/cloud-devops.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/cloud-devops.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/cloud-devops.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/en/cloud-devops.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/cloud-devops.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/cloud-devops.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/cloud-devops.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/cybersecurite.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/cybersecurite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/cybersecurity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/cybersecurite.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/en/cybersecurity.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/cybersecurite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/cybersecurity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/cybersecurite.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/gestion-projets.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/gestion-projets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/project-management.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/gestion-projets.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/en/project-management.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/gestion-projets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/project-management.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/gestion-projets.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/blockchain-formation.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/blockchain-formation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/blockchain-training.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/blockchain-formation.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/en/blockchain-training.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/blockchain-formation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/blockchain-training.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/blockchain-formation.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/contact.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/contact.html"/>
+  </url>
 </urlset>

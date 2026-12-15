@@ -32,6 +32,30 @@ Le fichier [`.htaccess`](.htaccess) à la racine de ce dépôt est déployé dan
 - **ajoute les en-têtes de sécurité** : HSTS, `nosniff`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy` ;
 - **règle le cache** (HTML toujours revalidé ; CSS, JS et images pendant 1 mois) **et la compression**.
 
+## Site bilingue (FR / EN)
+
+- **Français** à la racine (adresses inchangées), **anglais** dans `en/` avec des adresses anglaises :
+
+  | Français | Anglais |
+  |---|---|
+  | `index.html` | `en/` (`en/index.html`) |
+  | `conseil.html` | `en/consulting.html` |
+  | `web-mobile.html` | `en/web-mobile.html` |
+  | `integration.html` | `en/integration.html` |
+  | `cloud-devops.html` | `en/cloud-devops.html` |
+  | `cybersecurite.html` | `en/cybersecurity.html` |
+  | `gestion-projets.html` | `en/project-management.html` |
+  | `blockchain-formation.html` | `en/blockchain-training.html` |
+  | `contact.html` | `en/contact.html` |
+
+- Chaque page a le sélecteur **FR | EN** (barre du haut), qui mène à la page équivalente, et les balises
+  `canonical` et `hreflang` (`fr`, `en`, `x-default` vers le français). Le `sitemap.xml` liste les deux versions avec
+  leurs équivalents.
+- Pas de redirection automatique selon la langue du navigateur : le visiteur choisit.
+- Le formulaire de contact (`js/contact-form.js`) affiche ses messages dans la langue de la page (`<html lang>`).
+- **Modifier un texte** : modifier la page française **et** sa page anglaise ; une nouvelle page s'ajoute dans les deux
+  langues, au sitemap et dans le menu des deux langues.
+
 ## Ajouter une nouvelle application
 
 Exemple : une application nommée `crm`, à publier sur `crm.architech.sn`.
