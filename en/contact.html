@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | @rchitech</title>
+  <meta name="description" content="Contact @rchitech to talk about your digital project.">
+  <meta name="theme-color" content="#052B5B">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:site_name" content="@rchitech">
+  <meta property="og:title" content="Contact | @rchitech">
+  <meta property="og:description" content="Contact @rchitech to talk about your digital project.">
+  <link rel="canonical" href="https://architech.sn/en/contact.html">
+  <link rel="alternate" hreflang="fr" href="https://architech.sn/contact.html">
+  <link rel="alternate" hreflang="en" href="https://architech.sn/en/contact.html">
+  <link rel="alternate" hreflang="x-default" href="https://architech.sn/contact.html">
+  <link rel="icon" href="../images/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/forms.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Skip to content</a>
+  <button class="sidebar-toggle" type="button" aria-label="Open or close the menu" aria-controls="site-sidebar" aria-expanded="true"><i class="fa-solid fa-bars"></i></button>
+
+  <aside class="sidebar" id="site-sidebar">
+    <a class="brand" href="index.html"><img class="brand-mark" src="../images/brand-icon.png" alt="" width="44" height="44"><span><strong>@rchitech</strong><small>Design, build, secure, teach</small></span></a>
+    <div class="sidebar-label">EXPERTISE</div>
+    <nav class="side-nav" aria-label="Main navigation">
+        <a href="index.html"><i class="fa-solid fa-house"></i><span>Home</span></a>
+        <a href="consulting.html"><i class="fa-solid fa-compass"></i><span>Audit & consulting</span></a>
+        <a href="web-mobile.html"><i class="fa-solid fa-code"></i><span>Development</span></a>
+        <a href="integration.html"><i class="fa-solid fa-puzzle-piece"></i><span>Solution integration</span></a>
+        <a href="cloud-devops.html"><i class="fa-solid fa-cloud"></i><span>Cloud & DevOps</span></a>
+        <a href="cybersecurity.html"><i class="fa-solid fa-shield-halved"></i><span>Cybersecurity</span></a>
+        <a href="project-management.html"><i class="fa-solid fa-list-check"></i><span>Project management</span></a>
+        <a href="blockchain-training.html"><i class="fa-solid fa-link"></i><span>Blockchain & training</span></a>
+        <a href="contact.html" class="active" aria-current="page"><i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+    </nav>
+    <div class="sidebar-bottom"><span class="status-dot"></span> Digital consulting & engineering
+      <a class="sidebar-contact" href="contact.html#form">Let's talk about your project <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </aside>
+  <div class="sidebar-scrim"></div>
+
+  <div class="site-shell">
+    <header class="topbar"><span class="topbar-tagline">Digital consulting & engineering</span><div class="topbar-actions"><nav class="lang-switch" aria-label="Language"><a href="../contact.html" lang="fr" hreflang="fr" title="Version française">FR</a><span aria-current="page" lang="en">EN</span></nav><a href="contact.html#form">Talk to an expert <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></header>
+    <main id="contenu">
+      <section class="hero">
+        <h1>Contact us</h1>
+        <p>Let's talk about your IT projects and needs</p>
+      </section>
+      <section id="form">
+        <h2>Let's talk about your project</h2>
+        <p class="section-intro">Describe your need in a few lines: we will get back to you quickly.</p>
+        <form class="contact-form" data-mailto="contact@architech.sn" id="contact-form"> <div class="form-grid"> <div class="form-group"><label for="name">Name <span aria-hidden="true" class="req">*</span></label><input autocomplete="name" id="name" name="name" required="" type="text"/></div> <div class="form-group"><label for="email">Email <span aria-hidden="true" class="req">*</span></label><input autocomplete="email" id="email" name="email" required="" type="email"/></div> <div class="form-group form-group--full"><label for="service">Service required <span aria-hidden="true" class="req">*</span></label><select id="service" name="service" required=""><option value="">Choose a service</option><option value="conseil">Audit &amp; consulting</option><option value="web-mobile">Web &amp; mobile development</option><option value="integration">Solution integration</option><option value="cloud-devops">Cloud &amp; DevOps</option><option value="cybersecurite">Cybersecurity &amp; audit</option><option value="gestion-projets">IT project management</option><option value="blockchain">Blockchain &amp; crypto-assets</option><option value="formation">Corporate training</option><option value="autre">Other request</option></select></div> <div class="form-group form-group--full"><label for="message">Message <span aria-hidden="true" class="req">*</span></label><textarea id="message" name="message" required=""></textarea></div> </div> <div class="form-actions"><button class="cta-button" type="submit">Send message <i class="fa-solid fa-paper-plane"></i></button><p aria-live="polite" class="form-status" id="form-status" role="status"></p></div> </form>
+        <div id="form-success" class="form-success" role="status" tabindex="-1" hidden="">
+          <h3>Thank you for your message</h3>
+          <p id="form-success-text"></p>
+          <button class="cta-button" id="form-reset" type="button">Send another message</button>
+        </div>
+      </section>
+      <section>
+        <h2>How to reach us</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-envelope"></i></div>
+            <h3>General enquiries</h3>
+            <p><a href="mailto:contact@architech.sn">contact@architech.sn</a></p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-handshake"></i></div>
+            <h3>Sales enquiries</h3>
+            <p><a href="mailto:commercial@architech.sn">commercial@architech.sn</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer"><img class="footer-logo" src="../images/logo.png" alt="@rchitech — Design, build, secure, teach" width="139" height="36"><p>© 2026 @rchitech · Design, build, secure, teach</p></footer>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/contact-form.js" defer></script>
+</body>
+</html>

@@ -1,6 +1,18 @@
-/* contact-form.js — formulaire de contact (chargé sur contact.html uniquement) */
+/* contact-form.js — formulaire de contact (chargé sur contact.html et en/contact.html) ; textes dans la langue de la page */
 (function () {
   'use strict';
+  const en = document.documentElement.lang === 'en';
+  const T = en ? {
+    sent: (name) => 'Thank you ' + name + ', your message has been sent. We will get back to you shortly.',
+    failed: (mail) => 'Sending failed. Please try again or write to us directly at ' + mail + '.',
+    subject: '[@rchitech website] ', name: 'Name', email: 'Email', service: 'Service',
+    mailer: (mail) => 'Your email app is opening with your message ready to send. If nothing opens, write to us at ' + mail + '.'
+  } : {
+    sent: (name) => 'Merci ' + name + ', votre message a bien été envoyé. Nous vous répondons rapidement.',
+    failed: (mail) => "L'envoi a échoué. Réessayez ou écrivez-nous directement à " + mail + '.',
+    subject: '[Site @rchitech] ', name: 'Nom', email: 'Email', service: 'Service',
+    mailer: (mail) => "Votre application de messagerie s'ouvre avec votre message prêt à envoyer. Si rien ne s'ouvre, écrivez-nous à " + mail + '.'
+  };
   const form = document.getElementById('contact-form');
   if (!form) return;
   const success = document.getElementById('form-success');
@@ -33,23 +45,23 @@
         const res = await fetch(form.dataset.endpoint, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ ...d, service })
+          body: JSON.stringify({ ...d, service, lang: en ? 'en' : 'fr' })
         });
         if (!res.ok) throw new Error(res.status);
-        showSuccess('Merci ' + d.name + ', votre message a bien été envoyé. Nous vous répondons rapidement.');
+        showSuccess(T.sent(d.name));
       } catch (err) {
-        status.textContent = "L'envoi a échoué. Réessayez ou écrivez-nous directement à " + form.dataset.mailto + '.';
+        status.textContent = T.failed(form.dataset.mailto);
         status.classList.add('is-error');
       }
       return;
     }
 
-    const subject = '[Site @rchitech] ' + service + ' — ' + d.name;
-    const bodyText = 'Nom : ' + d.name + '\nEmail : ' + d.email + '\nService : ' + service + '\n\n' + d.message;
+    const subject = T.subject + service + ' — ' + d.name;
+    const sep = en ? ': ' : ' : ';
+    const bodyText = T.name + sep + d.name + '\n' + T.email + sep + d.email + '\n' + T.service + sep + service + '\n\n' + d.message;
     location.href = 'mailto:' + form.dataset.mailto +
       '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyText);
-    showSuccess("Votre application de messagerie s'ouvre avec votre message prêt à envoyer. " +
-      "Si rien ne s'ouvre, écrivez-nous à " + form.dataset.mailto + '.');
+    showSuccess(T.mailer(form.dataset.mailto));
   });
 
   document.getElementById('form-reset').addEventListener('click', () => {
