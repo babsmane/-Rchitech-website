@@ -97,3 +97,8 @@ section.cta-panel { border: 0; background: linear-gradient(130deg, var(--navy), 
   }
   .hero h1 { font-size: 32px; }
 }
+
+/* --- Liens dans le texte (mentions légales) et pied de page --- */
+main section p a { color: #008fbd; font-weight: 600; text-decoration: none; }
+main section p a:hover, .site-footer a:hover { text-decoration: underline; }
+.site-footer a { color: inherit; font-weight: 600; text-decoration: none; }
