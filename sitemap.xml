@@ -108,4 +108,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/contact.html"/>
   </url>
+  <url>
+    <loc>https://architech.sn/mentions-legales.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/mentions-legales.html"/>
+  </url>
+  <url>
+    <loc>https://architech.sn/en/legal-notice.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://architech.sn/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://architech.sn/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://architech.sn/mentions-legales.html"/>
+  </url>
 </urlset>
